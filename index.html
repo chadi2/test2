@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Brand - Fashion & Tech E-commerce</title>
+    <meta name="description" content="Discover the latest in fashion and technology at Your Brand. Shop premium clothing, accessories, and cutting-edge tech products with amazing deals.">
+    <meta name="keywords" content="fashion, tech, e-commerce, clothing, gadgets, electronics, online shopping">
+    <meta property="og:title" content="Your Brand - Fashion & Tech E-commerce">
+    <meta property="og:description" content="Where style meets innovation. Shop the latest fashion and tech products.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1552374196-c4e7ffc6e126?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80">
+    <meta property="og:url" content="https://yourbrand.com">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Roboto:wght@300;400;500&display=swap">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo" id="logo-link">
+                <img src="Gemini_Generated_Image_b29illb29illb29i.png" alt="Arva Logo">
+                <span>arva</span>
+            </a>
+
+            <button class="menu-btn" id="menu-btn">
+                <i class="fas fa-bars"></i> Menu
+            </button>
+
+            <nav class="nav-bar" id="nav-bar">
+                <ul class="nav-list">
+                    <li><button class="nav-btn active" data-page="home"><i class="fas fa-home"></i> Home</button></li>
+                    <li><button class="nav-btn" data-page="fashion"><i class="fas fa-tshirt"></i> Fashion</button></li>
+                    <li><button class="nav-btn" data-page="tech"><i class="fas fa-laptop"></i> Tech</button></li>
+                </ul>
+            </nav>
+
+            <button class="theme-toggle" id="theme-toggle">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- POS System Section -->
+    <section class="pos-section" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 1rem 0; text-align: center; position: relative; overflow: hidden; width: 100%; border-top: 2px solid rgba(255,255,255,0.2); border-bottom: 2px solid rgba(255,255,255,0.2);">
+        <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: url('data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 100 100\'%3E%3Ccircle cx=\'50\' cy=\'50\' r=\'40\' fill=\'rgba(255,255,255,0.1)\'/%3E%3C/svg%3E') no-repeat center; opacity: 0.3;"></div>
+        <div class="container" style="position: relative; z-index: 1;">
+            <h1 style="font-size: 1.5rem; margin: 0; font-weight: 600;">POS System Sales</h1>
+            <p style="font-size: 1rem; margin: 0.5rem 0 0 0;">Streamline your business with our advanced Point of Sale systems</p>
+        </div>
+    </section>
+
+
+
+    <!-- Section Toggle -->
+    <div class="container">
+        <div class="section-toggle">
+            <div class="toggle-btn active" data-section="fashion">
+                <i class="fas fa-tshirt"></i> Fashion Sale
+            </div>
+            <div class="toggle-btn" data-section="tech">
+                <i class="fas fa-laptop"></i> Tech Sale
+            </div>
+        </div>
+    </div>
+
+    <!-- Fashion Sale Section -->
+    <section class="product-section fashion-section active" id="fashion-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Fashion Sale</h2>
+                <p>Don't miss out on these amazing fashion deals!</p>
+            </div>
+            
+            <div class="products-grid">
+                <!-- Sale Product 1 - Fashion -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1552374196-c4e7ffc6e126?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Urban T-Shirt" loading="lazy" width="400" height="400">
+                        <span class="product-tag">50% OFF</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-header">
+                            <h3 class="product-title">Urban Graphic T-Shirt</h3>
+                            
+                                <i class="fas fa-heart"></i>
+                            </button>
+                        </div>
+                        <div class="product-price">$19.99 <span style="text-decoration: line-through; color: #999; font-size: 1rem;">$39.99</span></div>
+                        <p class="product-description">Premium cotton t-shirt with unique graphic print. Comfortable and stylish.</p>
+                        <div class="product-actions">
+                            <a href="https://wa.me/96181619585?text=Hi! I want to buy Urban Graphic T-Shirt" class="btn btn-primary whatsapp-btn">
+                                <i class="fab fa-whatsapp"></i> Instant Purchase
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Sale Product 2 - Fashion -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Denim Jacket">
+                        <span class="product-tag">40% OFF</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-header">
+                            <h3 class="product-title">Vintage Denim Jacket</h3>
+                        </div>
+                        <div class="product-price">$47.99 <span style="text-decoration: line-through; color: #999; font-size: 1rem;">$79.99</span></div>
+                        <p class="product-description">Classic denim jacket with a modern fit. Perfect for layering in any season.</p>
+                        <div class="product-actions">
+                            <a href="https://wa.me/96181619585?text=Hi! I want to buy Vintage Denim Jacket" class="btn btn-primary whatsapp-btn">
+                                <i class="fab fa-whatsapp"></i> Instant Purchase
+                            </a>
+                        </div>
+                       
+                    </div>
+                </div>
+                
+                <!-- Sale Product 3 - Fashion -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1609505848912-b7c3b8b4beda?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Jogger Pants">
+                        <span class="product-tag">35% OFF</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Essential Jogger Pants</h3>
+                        <div class="product-price">$32.49 <span style="text-decoration: line-through; color: #999; font-size: 1rem;">$49.99</span></div>
+                        <p class="product-description">Comfortable and stylish jogger pants with tapered fit and adjustable cuffs.</p>
+                        <div class="product-actions">
+                            <a href="https://wa.me/96181619585?text=Hi! I want to buy Essential Jogger Pants" class="btn btn-primary whatsapp-btn">
+                                <i class="fab fa-whatsapp"></i> Instant Purchase
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Sale Product 4 - Fashion -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Hoodie">
+                        <span class="product-tag">30% OFF</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-header">
+                            <h3 class="product-title">Oversized Street Hoodie</h3>
+                        </div>
+                        <div class="product-price">$45.49 <span style="text-decoration: line-through; color: #999; font-size: 1rem;">$64.99</span></div>
+                        <p class="product-description">Cozy oversized hoodie with front pocket and adjustable drawstrings.</p>
+                        <div class="product-actions">
+                            <a href="https://wa.me/96181619585?text=Hi! I want to buy Oversized Street Hoodie" class="btn btn-primary whatsapp-btn">
+                                <i class="fab fa-whatsapp"></i> Instant Purchase
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Sale Section -->
+    <section class="product-section tech-section" id="tech-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Tech Sale</h2>
+                <p>Amazing deals on cutting-edge technology!</p>
+            </div>
+            
+            <div class="products-grid">
+                <!-- Sale Product 1 - Tech -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Wireless Earbuds">
+                        <span class="product-tag">30% OFF</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-header">
+                            <h3 class="product-title">Wireless Pro Earbuds</h3>
+                        </div>
+                        <div class="product-price">$90.99 <span style="text-decoration: line-through; color: #999; font-size: 1rem;">$129.99</span></div>
+                        <p class="product-description">Premium sound quality with noise cancellation and 24h battery life.</p>
+                        <div class="product-actions">
+                            <a href="https://wa.me/96181619585?text=Hi! I want to buy Wireless Pro Earbuds" class="btn btn-primary whatsapp-btn">
+                                <i class="fab fa-whatsapp"></i> Instant Purchase
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Sale Product 2 - Tech -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Headphones">
+                        <span class="product-tag">25% OFF</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-header">
+                            <h3 class="product-title">Noise Cancelling Headphones</h3>
+                        </div>
+                        <div class="product-price">$119.99 <span style="text-decoration: line-through; color: #999; font-size: 1rem;">$159.99</span></div>
+                        <p class="product-description">Immerse yourself in music with these comfortable over-ear headphones.</p>
+                        <div class="product-actions">
+                            <a href="https://wa.me/96181619585?text=Hi! I want to buy Noise Cancelling Headphones" class="btn btn-primary whatsapp-btn">
+                                <i class="fab fa-whatsapp"></i> Instant Purchase
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Sale Product 3 - Tech -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1585298723682-7115561c51b7?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Smart Watch">
+                        <span class="product-tag">20% OFF</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-header">
+                            <h3 class="product-title">Smart Fitness Watch</h3>
+                        </div>
+                        <div class="product-price">$159.99 <span style="text-decoration: line-through; color: #999; font-size: 1rem;">$199.99</span></div>
+                        <p class="product-description">Track your health metrics with this advanced smartwatch with heart rate monitoring.</p>
+                        <div class="product-actions">
+                            <a href="https://wa.me/96181619585?text=Hi! I want to buy Smart Fitness Watch" class="btn btn-primary whatsapp-btn">
+                                <i class="fab fa-whatsapp"></i> Instant Purchase
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Sale Product 4 - Tech -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Portable Speaker">
+                        <span class="product-tag">35% OFF</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Bluetooth Portable Speaker</h3>
+                        <div class="product-price">$58.49 <span style="text-decoration: line-through; color: #999; font-size: 1rem;">$89.99</span></div>
+                        <p class="product-description">Powerful sound in a compact, waterproof design. Perfect for outdoor adventures.</p>
+                        <div class="product-actions">
+                            <a href="https://wa.me/96181619585?text=Hi! I want to buy Bluetooth Portable Speaker" class="btn btn-primary whatsapp-btn">
+                                <i class="fab fa-whatsapp"></i> Instant Purchase
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Details Modal -->
+    <div class="product-details-modal" id="product-details-modal">
+        <div class="product-details-content">
+            <span class="close-details" id="close-details">&times;</span>
+            <div class="product-details-grid">
+                <div class="product-details-image">
+                    <img id="details-image" src="" alt="">
+                    <div class="image-gallery" id="image-gallery">
+                        <!-- Gallery thumbnails will be populated here -->
+                    </div>
+                </div>
+                
+   
+
+    <!-- Floating Action Buttons -->
+    <div class="floating-buttons">
+        <a href="https://wa.me/96181619585?text=Hi! I want to buy products from your website" class="fab-btn whatsapp-fab" title="WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="https://instagram.com/yourr_brandshop" class="fab-btn instagram-fab" title="Instagram">
+            <i class="fab fa-instagram"></i>
+        </a>
+        <a href="tel:+96181619585" class="fab-btn phone-fab" title="Call Now">
+            <i class="fas fa-phone"></i>
+        </a>
+    </div>
+
+
+
+
+
+
+
+    <div class="overlay" id="overlay"></div>
+
+   
+  
+
+
+
+    <!-- Footer Bar -->
+    <footer style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 1rem 0; text-align: center; position: relative; overflow: hidden; width: 100%; border-top: 2px solid rgba(255,255,255,0.2);">
+        <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: url('data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 100 100\'%3E%3Ccircle cx=\'50\' cy=\'50\' r=\'40\' fill=\'rgba(255,255,255,0.1)\'/%3E%3C/svg%3E') no-repeat center; opacity: 0.3;"></div>
+        <div style="position: relative; z-index: 1; font-size: 1.2rem; font-weight: 600; display: flex; align-items: center; justify-content: center; gap: 0.5rem;">
+            <a href="https://wa.me/96181619585?text=Hi! I want to buy products from your website" style="color: white; text-decoration: none; display: flex; align-items: center; gap: 0.5rem;">
+                <i class="fab fa-whatsapp"></i>
+                Delivery all over Lebanon
+            </a>
+        </div>
+    </footer>
+    <script>
+        // Theme toggle functionality for home page
+        document.addEventListener('DOMContentLoaded', function() {
+            const themeToggle = document.getElementById('theme-toggle');
+            const body = document.body;
+            const logoLink = document.getElementById('logo-link');
+
+            // Define logos with exact styles to match fashion and tech pages
+            const lightLogo = '<img src="Gemini_Generated_Image_b29illb29illb29i.png" alt="Arva Logo" style="height: 50px; width: 50px; border-radius: 50%; object-fit: cover; margin-right: 10px; border: 2px solid #4CAF50;"><span style="color: #4CAF50; font-weight: bold; font-size: 1.5rem; text-shadow: 1px 1px 2px rgba(76, 175, 80, 0.5); letter-spacing: 1px;">arva</span>';
+            const darkLogo = '<img src="yourbrand_logo.png" alt="YourBrand Logo"><span>Your</span><span style="color: #19C2FF;">Brand</span>';
+
+            // Check for saved theme preference or default to light mode
+            const currentTheme = localStorage.getItem('theme') || 'light';
+            if (currentTheme === 'dark') {
+                body.classList.add('dark-mode');
+                themeToggle.innerHTML = '<i class="fas fa-sun"></i>';
+                themeToggle.classList.add('active');
+                logoLink.innerHTML = darkLogo;
+                logoLink.className = 'logo';
+            } else {
+                themeToggle.innerHTML = '<i class="fas fa-moon"></i>';
+                themeToggle.classList.remove('active');
+                logoLink.innerHTML = lightLogo;
+                logoLink.className = 'logo';
+            }
+
+            themeToggle.addEventListener('click', function() {
+                body.classList.toggle('dark-mode');
+                themeToggle.classList.toggle('active');
+
+                if (body.classList.contains('dark-mode')) {
+                    themeToggle.innerHTML = '<i class="fas fa-sun"></i>';
+                    localStorage.setItem('theme', 'dark');
+                    logoLink.innerHTML = darkLogo;
+                    logoLink.className = 'logo';
+                } else {
+                    themeToggle.innerHTML = '<i class="fas fa-moon"></i>';
+                    localStorage.setItem('theme', 'light');
+                    logoLink.innerHTML = lightLogo;
+                    logoLink.className = 'logo';
+                }
+            });
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
+        

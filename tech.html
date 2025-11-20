@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Products - YourBrand</title>
+    <meta name="description" content="Discover cutting-edge tech products at YourBrand. Shop wireless earbuds, smart watches, laptops, and more with premium quality and competitive prices.">
+    <meta name="keywords" content="tech, gadgets, electronics, wireless earbuds, smart watch, laptop, headphones, speaker">
+    <meta property="og:title" content="Tech Products - YourBrand">
+    <meta property="og:description" content="Cutting-edge gadgets and accessories for the modern lifestyle.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1546868871-7041f2a55e12?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80">
+    <meta property="og:url" content="https://yourbrand.com/tech.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Roboto:wght@300;400;500&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="yourbrand_logo.png" alt="YourBrand Logo">
+                Your<span>Brand</span>
+            </a>
+
+            <button class="menu-btn" id="menu-btn">
+                <i class="fas fa-bars"></i> Menu
+            </button>
+
+            <nav class="nav-bar" id="nav-bar">
+                <ul class="nav-list">
+                    <li><button class="nav-btn" data-page="home"><i class="fas fa-home"></i> Home</button></li>
+                    <li><button class="nav-btn" data-page="fashion"><i class="fas fa-tshirt"></i> Fashion</button></li>
+                    <li><button class="nav-btn active" data-page="tech"><i class="fas fa-laptop"></i> Tech</button></li>
+                </ul>
+            </nav>
+
+            <button class="theme-toggle" id="theme-toggle">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Tech Section -->
+    <section class="tech-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Tech Products</h2>
+                <p>Cutting-edge gadgets and accessories</p>
+            </div>
+            
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Wireless Earbuds">
+                        <span class="product-tag">Bestseller</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-header">
+                            <h3 class="product-title">Wireless Pro Earbuds</h3>
+                            <button class="wishlist-btn" data-product="Wireless Pro Earbuds">
+                                <i class="fas fa-heart"></i>
+                            </button>
+                        </div>
+                        <div class="product-price">$129.99</div>
+                        <p class="product-description">Premium sound quality with noise cancellation and 24h battery life.</p>
+                        <div class="product-actions">
+                            <a href="https://wa.me/96181619585?text=Hi! I want to buy Wireless Pro Earbuds" class="btn btn-primary whatsapp-btn">
+                                <i class="fab fa-whatsapp"></i> Instant Purchase
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1585298723682-7115561c51b7?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Smart Watch" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-header">
+                            <h3 class="product-title">Smart Fitness Watch</h3>
+                            <button class="wishlist-btn" data-product="Smart Fitness Watch">
+                                <i class="fas fa-heart"></i>
+                            </button>
+                        </div>
+                        <div class="product-price">$199.99</div>
+                        <p class="product-description">Track your health metrics with this advanced smartwatch with heart rate monitoring.</p>
+                        <div class="product-actions">
+                            <a href="https://wa.me/96181619585?text=Hi! I want to buy Smart Fitness Watch" class="btn btn-primary whatsapp-btn">
+                                <i class="fab fa-whatsapp"></i> Instant Purchase
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Headphones">
+                        <span class="product-tag">New</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Noise Cancelling Headphones</h3>
+                        <div class="product-price">$159.99</div>
+                        <p class="product-description">Immerse yourself in music with these comfortable over-ear headphones.</p>
+                        <div class="product-actions">
+                            <a href="https://wa.me/96181619585?text=Hi! I want to buy Noise Cancelling Headphones" class="btn btn-primary whatsapp-btn">
+                                <i class="fab fa-whatsapp"></i> Instant Purchase
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Portable Speaker">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-header">
+                            <h3 class="product-title">Bluetooth Portable Speaker</h3>
+                            <button class="wishlist-btn" data-product="Bluetooth Portable Speaker">
+                                <i class="fas fa-heart"></i>
+                            </button>
+                        </div>
+                        <div class="product-price">$89.99</div>
+                        <p class="product-description">Powerful sound in a compact, waterproof design. Perfect for outdoor adventures.</p>
+                        <div class="product-actions">
+                            <a href="https://wa.me/96181619585?text=Hi! I want to buy Bluetooth Portable Speaker" class="btn btn-primary whatsapp-btn">
+                                <i class="fab fa-whatsapp"></i> Instant Purchase
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 5 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1593642632823-8f785ba67e45?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Laptop">
+                        <span class="product-tag">New</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-header">
+                            <h3 class="product-title">Ultra-Thin Laptop</h3>
+                            <button class="wishlist-btn" data-product="Ultra-Thin Laptop">
+                                <i class="fas fa-heart"></i>
+                            </button>
+                        </div>
+                        <div class="product-price">$1,299.99</div>
+                        <p class="product-description">Powerful performance in a sleek design. Perfect for work and entertainment.</p>
+                        <div class="product-actions">
+                            <a href="https://wa.me/96181619585?text=Hi! I want to buy Ultra-Thin Laptop" class="btn btn-primary whatsapp-btn">
+                                <i class="fab fa-whatsapp"></i> Instant Purchase
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 6 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Wireless Mouse">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-header">
+                            <h3 class="product-title">Ergonomic Wireless Mouse</h3>
+                            <button class="wishlist-btn" data-product="Ergonomic Wireless Mouse">
+                                <i class="fas fa-heart"></i>
+                            </button>
+                        </div>
+                        <div class="product-price">$49.99</div>
+                        <p class="product-description">Comfortable design with precision tracking for all-day productivity.</p>
+                        <div class="product-actions">
+                            <a href="https://wa.me/96181619585?text=Hi! I want to buy Ergonomic Wireless Mouse" class="btn btn-primary whatsapp-btn">
+                                <i class="fab fa-whatsapp"></i> Instant Purchase
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script>
+        // Theme toggle functionality for tech page
+        document.addEventListener('DOMContentLoaded', function() {
+            const themeToggle = document.getElementById('theme-toggle');
+            const body = document.body;
+
+            // Check for saved theme preference or default to light mode
+            const currentTheme = localStorage.getItem('theme') || 'light';
+            if (currentTheme === 'dark') {
+                body.classList.add('dark-mode');
+                themeToggle.innerHTML = '<i class="fas fa-sun"></i>';
+                themeToggle.classList.add('active');
+            } else {
+                themeToggle.innerHTML = '<i class="fas fa-moon"></i>';
+                themeToggle.classList.remove('active');
+            }
+
+            themeToggle.addEventListener('click', function() {
+                body.classList.toggle('dark-mode');
+                themeToggle.classList.toggle('active');
+
+                if (body.classList.contains('dark-mode')) {
+                    themeToggle.innerHTML = '<i class="fas fa-sun"></i>';
+                    localStorage.setItem('theme', 'dark');
+                } else {
+                    themeToggle.innerHTML = '<i class="fas fa-moon"></i>';
+                    localStorage.setItem('theme', 'light');
+                }
+            });
+        });
+    </script>
+    <script src="script.js" defer></script>
+    <!-- Floating Action Buttons -->
+    <div class="floating-buttons">
+        <a href="https://wa.me/96181619585?text=Hi! I want to buy products from your website" class="fab-btn whatsapp-fab" title="WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="https://instagram.com/yourr_brandshop" class="fab-btn instagram-fab" title="Instagram">
+            <i class="fab fa-instagram"></i>
+        </a>
+        <a href="tel:+96181619585" class="fab-btn phone-fab" title="Call Now">
+            <i class="fas fa-phone"></i>
+        </a>
+    </div>
+</body>
